@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Student Learning & Skill Development Portal</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+
+<main class="main">
+<section class="hero"><h1>🎓 Student Learning &amp; Skill Development Portal</h1>
+<p>Discover courses, access study materials, take online MCQ examinations, check results and track your learning progress — one centralized platform for college students.</p>
+<p><a class="btn btn-light" href="register.html">Register as Student</a><a class="btn btn-secondary" href="login.html">Login</a></p></section>
+<h2>What you can do</h2><div class="grid">
+<div class="card"><h3>📚 Learn Courses</h3><p>HTML/CSS, JavaScript, Python, Java, Computer Networks and DBMS with search and category filters.</p></div>
+<div class="card"><h3>📄 Study Materials</h3><p>Open and download notes, cheatsheets and exercises for every course.</p></div>
+<div class="card"><h3>📝 Online Examination</h3><p>MCQ tests with timer, question palette, instant score and answer review.</p></div>
+<div class="card"><h3>📈 Track Progress</h3><p>Completed courses, quiz scores and overall learning percentage.</p></div></div>
+<div class="card"><h2>Demonstration Accounts (labelled demo only)</h2>
+<p><strong>Student:</strong> student@demo.com / student123<br>
+<strong>Teacher:</strong> teacher@demo.com / teacher123<br>
+<strong>Admin:</strong> admin@demo.com / admin123</p>
+<p><a class="btn" href="login.html">Go to Login</a></p>
+<p><small>Educational prototype using browser LocalStorage. This is not production-grade security; a real multi-user system needs a secure backend and database.</small></p></div>
+</main>
+<script src="js/storage.js"></script><script src="js/app.js"></script>
+<script>
+// Login first: nobody enters the portal without logging in.
+(function(){ var user=currentUser(); if(!user){ location.replace("login.html"); }
+else { location.replace(user.role==="teacher"?"teacher.html":user.role==="admin"?"admin.html":"dashboard.html"); } })();
+</script>
+
+</body></html>

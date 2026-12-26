@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Student Learning & Skill Development Portal</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+
+<main class="auth-wrap"><div class="card"><h1>Login</h1>
+<div id="formError" class="error" hidden role="alert"></div>
+<form id="loginForm"><label for="email">Email Address *</label><input id="email" type="email" required autocomplete="email">
+<label for="password">Password *</label><input id="password" type="password" required autocomplete="current-password">
+<p><button class="btn" type="submit">Login</button></p></form>
+<h2>Demo Accounts</h2>
+<button class="btn btn-secondary" data-demo="student@demo.com|student123">Fill Student Demo</button>
+<button class="btn btn-secondary" data-demo="teacher@demo.com|teacher123">Fill Teacher Demo</button>
+<button class="btn btn-secondary" data-demo="admin@demo.com|admin123">Fill Admin Demo</button>
+<p>New student? <a href="register.html">Register here</a> • <a href="index.html">Home</a></p></div></main>
+<script src="js/storage.js"></script><script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+</body></html>

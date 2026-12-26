@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Examination | Student Learning & Skill Development Portal</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div class="layout"><aside class="sidebar" id="sidebar"></aside><main class="main">
+<h1>Online Examination</h1>
+<div class="card" id="examSetup"><label for="examCourse">Select Course Quiz</label><select id="examCourse"></select>
+<p>Each question gets 1 minute. Timer auto-submits when time ends. Use Previous/Next or the question numbers.</p>
+<button class="btn btn-success" id="startBtn">Start Examination</button></div>
+<div class="card" id="examBox" hidden><div class="topbar"><span class="timer" id="timer">⏱ 0:00</span></div>
+<div class="qnav" id="palette" aria-label="Question navigation"></div><div id="questionBox"></div>
+<p><button class="btn btn-secondary" id="prevBtn">⬅ Previous</button>
+<button class="btn" id="nextBtn">Next ➡</button>
+<button class="btn btn-success" id="submitBtn">Submit Examination</button></p></div>
+<div id="examResult"></div></main></div>
+<script src="js/storage.js"></script><script src="js/app.js"></script>
+<script src="js/examination.js"></script>
+</body></html>
